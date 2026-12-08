@@ -53,6 +53,42 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --color-ink: #f8f6f0;
+  --color-ink-2: #efede6;
+  --color-ink-3: #e6e2d8;
+  --color-gold: #98700b;
+  --color-gold-light: #a17b19;
+  --color-gold-deep: #795907;
+  --color-ivory: #211f1a;
+  --color-muted: #655f54;
+  --color-rose: #bd2d61;
+  --color-rose-light: #a52651;
+}
+
+html[data-theme="light"] .lux-card {
+  background: linear-gradient(160deg, rgba(255,255,255,0.82), rgba(255,255,255,0.45));
+  border-color: rgba(130,100,24,0.24);
+}
+
+html[data-theme="light"] .text-gold-gradient {
+  background-image: linear-gradient(100deg, #795907 0%, #a17b19 22%, #98700b 40%, #b38d2a 52%, #8d680d 65%, #a17b19 82%, #795907 100%);
+}
+
+html[data-theme="light"] .text-rose-gradient {
+  background-image: linear-gradient(100deg, #a52651, #bd2d61 45%, #795907 100%);
+}
+
+html[data-theme="light"] .theme-dark-surface .text-ivory {
+  color: #f6f0e4;
+}
+
+html[data-theme="light"] .theme-dark-surface .text-muted {
+  color: #a69f90;
+}
+
 ::selection { background: var(--color-gold); color: var(--color-ink); }
 
 /* Gold shimmering text */

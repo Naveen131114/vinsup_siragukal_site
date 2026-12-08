@@ -12,13 +12,13 @@ export const site = {
   countdownTo: "2026-12-12T10:00:00+05:30",
   venue: {
     name: "Vinsup Infotech Pvt Ltd & Vinsup Fashion Academy",
-    address: "Your full venue address, Madurai, Tamil Nadu", // ← edit
-    mapUrl: "https://maps.google.com/?q=Vinsup+Infotech+Madurai", // ← paste your Google Maps link
+    address: "PM Tower, Kalavasal Signal, Madurai, Tamil Nadu", // ← edit
+    mapUrl: "https://maps.app.goo.gl/FiMNet1F9Y5kvcMm6", // ← paste your Google Maps link
   },
   contact: {
-    phone: "+91 00000 00000", // ← edit
-    email: "info@vinsup.in", // ← edit
-    instagram: "https://www.instagram.com/", // ← your Instagram page
+    phone: "+91 74184 15755", // ← edit
+    email: "vinsupinfotech@gmail.com", // ← edit
+    instagram: "https://www.instagram.com/vinsupinfotech/", // ← your Instagram page
   },
 };
 
@@ -48,11 +48,11 @@ export const careerEvent = {
     "Roadmap from student to professional",
     "Open to students, graduates & career switchers",
   ],
-  invitation: "/images/invite-career.jpg", // your designed invitation (optional)
+  invitation: "/images/invite-career.png", // your designed invitation (optional)
   guests: [
-    { name: "Chief Guest Name", designation: "Designation, Organisation", photo: "/images/guests/it-1.jpg" },
-    { name: "Chief Guest Name", designation: "Designation, Organisation", photo: "/images/guests/it-2.jpg" },
-    { name: "Chief Guest Name", designation: "Designation, Organisation", photo: "/images/guests/it-3.jpg" },
+    { name: "Ms.Mathumathi V", designation: "SDE 2 - Infra & DevOps, M2P Fintech", photo: "/images/guests/it-1.jpeg" },
+    { name: "Ms.Deepthi S", designation: "HR Executive, WeAlwin Technologies", photo: "/images/guests/it-2.jpeg" },
+    { name: "Mrs.Divya R ", designation: "Senior Social Media Marketer, WeAlwin Technologies", photo: "/images/guests/it-3.jpeg" },
   ],
 };
 
@@ -71,13 +71,13 @@ export const runwayEvent = {
     "Celebrity chief guests & jury",
     "Photo moments, music & celebration",
   ],
-  invitations: ["/images/invite-runway-details.jpg", "/images/invite-runway-guests.jpg"],
+  invitations: ["/images/invite-runway-details.jpeg", "/images/invite-runway-guests.png"],
   guests: [
-    { name: "Chief Guest Name", designation: "Designation", photo: "/images/guests/runway-1.jpg" },
-    { name: "Chief Guest Name", designation: "Designation", photo: "/images/guests/runway-2.jpg" },
-    { name: "Chief Guest Name", designation: "Designation", photo: "/images/guests/runway-3.jpg" },
-    { name: "Chief Guest Name", designation: "Designation", photo: "/images/guests/runway-4.jpg" },
-    { name: "Chief Guest Name", designation: "Designation", photo: "/images/guests/runway-5.jpg" },
+    { name: "Mrs.LAKSHMI ASHOK M.K", designation: "Founder of KaBi Jewellery, KaBi Jewellery Rental, YuBi Designer & Bridal Studio", photo: "/images/guests/runway-1.jpeg" },
+    { name: "Ms.Sangeetha subbaiah BA, MSW", designation: "Lifestyle and Fashion Creator", photo: "/images/guests/runway-2.jpeg" },
+    { name: "Dr. S.Abinaya ", designation: "ITC Tamilnadu General Secretary", photo: "/images/guests/runway-3.jpeg" },
+    { name: "Dr. RajaRajeshwari ", designation: "President Indian Women Entrepreneurs Federation Tamilnadu", photo: "/images/guests/runway-4.jpeg" },
+    { name: "S.Jansirani M.sc.,", designation: "ITC Madurai Joint Secretary", photo: "/images/guests/runway-5.jpeg" },
   ],
 };
 
@@ -90,7 +90,7 @@ export const registrations = [
     id: "models",
     title: "Runway Models",
     text: "Walk the ramp at Runway Sparks. Register to audition as a model for the designer collections.",
-    url: "https://forms.gle/your-models-form",
+    url: "https://docs.google.com/forms/d/e/1FAIpQLSdffPwW36kXoAnykc1wiW0ceOzaVBjhuPCM9_SjxPrrGLIWYg/viewform",
     embed: "",
     icon: "model",
   },
@@ -98,15 +98,15 @@ export const registrations = [
     id: "makeup",
     title: "Makeup Artists",
     text: "Showcase your artistry backstage. Register to style the models for the show.",
-    url: "https://forms.gle/your-makeup-form",
+    url: "https://forms.gle/heesPFFifQJ75Asq6",
     embed: "",
     icon: "makeup",
   },
   {
-    id: "viewers",
+    id: "Participants",
     title: "Viewers & Participants",
     text: "Book your seat for the show. Entry ₹499 — limited seats available.",
-    url: "https://forms.gle/your-viewers-form",
+    url: "https://forms.gle/1FSrPcx6EZRQ1Qti9",
     embed: "",
     icon: "ticket",
     featured: true,
@@ -117,9 +117,9 @@ export const registrations = [
    Paste the full link of each Instagram Reel/Post.
    e.g. https://www.instagram.com/reel/C1a2B3c4D5e/                       */
 export const testimonials = [
-  { url: "https://www.instagram.com/reel/REPLACE_ID_1/", name: "Testimonial 1" },
-  { url: "https://www.instagram.com/reel/REPLACE_ID_2/", name: "Testimonial 2" },
-  { url: "https://www.instagram.com/reel/REPLACE_ID_3/", name: "Testimonial 3" },
-  { url: "https://www.instagram.com/reel/REPLACE_ID_4/", name: "Testimonial 4" },
-  { url: "https://www.instagram.com/reel/REPLACE_ID_5/", name: "Testimonial 5" },
+  { url: "https://www.instagram.com/reel/DglwnJthSHy/?utm_source=ig_web_copy_link&hvrq=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", name: "Testimonial 1" },
+  { url: "https://www.instagram.com/reel/DghtUp1hvUg/?utm_source=ig_web_copy_link&gwpx=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", name: "Testimonial 2" },
+  { url: "https://www.instagram.com/reel/DgU0CvADOpL/?utm_source=ig_web_copy_link&bqrl=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", name: "Testimonial 3" },
+  { url: "https://www.instagram.com/reel/Dgg1aFHDZNW/?utm_source=ig_web_copy_link&knvt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", name: "Testimonial 4" },
+  { url: "https://www.instagram.com/reel/DgKnvjagPrr/?utm_source=ig_web_copy_link&fqnt=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==", name: "Testimonial 5" },
 ];

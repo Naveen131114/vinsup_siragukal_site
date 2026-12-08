@@ -22,7 +22,7 @@ function ReelCard({ t, i }) {
             <iframe src={src} title={t.name} loading="lazy" allowFullScreen scrolling="no"
               className="absolute inset-0 h-full w-full border-0 bg-white" />
           ) : (
-            <a href={t.url} target="_blank" rel="noreferrer" className="group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(circle_at_50%_30%,#2b2418,#0e0c09_75%)] p-6 text-center">
+            <a href={t.url} target="_blank" rel="noreferrer" className="theme-dark-surface group absolute inset-0 flex flex-col items-center justify-center gap-4 bg-[radial-gradient(circle_at_50%_30%,#2b2418,#0e0c09_75%)] p-6 text-center">
               <span className="grid h-16 w-16 place-items-center rounded-full bg-gold/15 text-gold ring-1 ring-gold/40 transition group-hover:scale-110 group-hover:bg-gold group-hover:text-ink">
                 <Icon name="play" className="ml-1 h-7 w-7" />
               </span>

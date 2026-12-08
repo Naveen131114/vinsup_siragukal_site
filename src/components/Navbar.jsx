@@ -14,6 +14,9 @@ const links = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [theme, setTheme] = useState(() => (
+    window.localStorage.getItem("theme") === "light" ? "light" : "dark"
+  ));
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
@@ -21,6 +24,11 @@ export default function Navbar() {
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    window.localStorage.setItem("theme", theme);
+  }, [theme]);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -55,6 +63,15 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={() => setTheme((current) => current === "dark" ? "light" : "dark")}
+            aria-label={`Switch to ${theme === "dark" ? "light" : "dark"} theme`}
+            aria-pressed={theme === "light"}
+            className="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-gold/30 text-gold transition hover:bg-gold/10"
+          >
+            <Icon name={theme === "dark" ? "sun" : "moon"} />
+          </button>
           <a
             href="#register"
             className="rounded-full bg-gradient-to-r from-gold-deep via-gold to-gold-light px-4 py-2 text-xs font-bold tracking-wider text-ink uppercase shadow-[0_0_24px_-6px_rgba(212,175,55,.8)] transition hover:scale-105 sm:px-5 sm:text-[13px]"
